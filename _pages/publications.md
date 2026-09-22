@@ -13,7 +13,6 @@ You can also find my articles on [Google Scholar](https://scholar.google.com.hk/
    
 Journals
 ======
-2026
 1. **Ying Wang**, Jian Guo, Yanlong Zhao and Ji-Feng Zhang, [Distributed estimation with quantized measurements and communication over markovian switching topologies](https://www.sciencedirect.com/science/article/pii/S0005109825005540),  Automatica, 183: 112658, 2026. (Regular paper)
 2. Ru An, **Ying Wang**\*, Yanlong Zhao and Ji-Feng Zhang, [One-bit consensus of controllable linear multi-agent systems with communication noises](https://ieeexplore.ieee.org/document/11474929),  IEEE Trans. on Automatic Control, 71(9): 6052-6067, 2026.  (*Corresponding Author)
 3. Chuiliu Kong, and **Ying Wang**\*, [Adaptive tracking control for quantized linear stochastic regression systems: asymptotic property under non-periodic signals](https://ieeexplore.ieee.org/document/11495017), 	IEEE Trans. on Automatic Control, DOI: 10.1109/TAC.2026.3687847, 2026.
