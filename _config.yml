@@ -21,7 +21,7 @@ repository               : "yingwanghappy/yingwanghappy.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile_wy.jpg"
+  avatar           : "Photo_wy.jpg"
   name             : "Ying Wang (王颖)"
   pronouns         : # example: "she/her"  
   bio              : "Postdoc Researcher at KTH and AMSS"
