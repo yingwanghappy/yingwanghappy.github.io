@@ -12,10 +12,9 @@ I am a Postdoctoral Researcher in the [Department of Decision and Control System
 ## Research interests
 * System identification
 * Adaptive control
-* Consensus control
 * Quantized systems
-* Multiagent systems
-* Event-trigger mechanism
+* Multi-agent systems
+* Neural network training
 
 
 ## Contact
