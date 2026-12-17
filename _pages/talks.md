@@ -7,7 +7,8 @@ redirect_from:
   - /resume
 
 ---
-* **December 2025**: Online talk “Parameter identification based on quantized data” presented in the “Meet Tallented Doctor” Event Series, organized by the Chinese Association of Automation (CAA).
+* **August 2026**: “Distributed estimation of stochastic large models with binary-valued measurements” at the 23rd IFAC World Congress, Pusan, Korea.
+*  **December 2025**: Online talk “Parameter identification based on quantized data” presented in the “Meet Tallented Doctor” Event Series, organized by the Chinese Association of Automation (CAA).
 * **December 2025**:  “Quantized distributed estimation with event-triggered communication and packet loss” at the 64th IEEE Conference on Decision and Control, Rio de Janeiro, Brazil.
 * **December 2024**:  “Event-triggered distributed identification based on quantized data” at KTH, Stockholm, Sweden.
 * **November 2024**: Online talk “A unified identification algorithm based on binary-valued observations with time-varying thresholds” at Nankai University, Tianjing.
