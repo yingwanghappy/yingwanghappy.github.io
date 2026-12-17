@@ -11,7 +11,7 @@ You can also find my articles on [Google Scholar](https://scholar.google.com.hk/
 
 Preprints
 ======
-1.**Ying Wang**, Yanlong Zhao*, Ji-Feng Zhang and Karl Henrik Johansson, Communication-efficient distributed parameter estimation with event-triggered one-bit quantization and markovian packet losses, under review, 2026.
+1. **Ying Wang**, Yanlong Zhao*, Ji-Feng Zhang and Karl Henrik Johansson, Communication-efficient distributed parameter estimation with event-triggered one-bit quantization and markovian packet losses, under review, 2026.
 2. Jian Guo,**Ying Wang**, Yanlong Zhao and Ji-Feng Zhang, Regularized sparse parameter identification for stochastic systems with collinearity, under review, 2026.
 3. Die Gan, Shuning Chen and **Ying Wang**\*, [Distributed LMS tracking of time-varying parameters under compressed communication](https://arxiv.org/abs/2610.39229), under review, 2026.
 4. Tianning Han, **Ying Wang**, Zhenxiao Tang and Yanlong Zhao*, Asymptotically optimal and low-complexity identification for binary-valued systems, under review, 2026.
