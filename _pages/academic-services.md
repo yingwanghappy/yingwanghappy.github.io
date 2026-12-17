@@ -11,7 +11,6 @@ redirect_from:
 - IEEE Transactions on Automatic Control (TAC)
 - SIAM Journal on Control and Optimization (SICON)
 - Automatica
-- IEEE Journal on Selected Areas in Communications (JSAC)
 - IEEE Transactions on Cybernetics(TYCB)
 - IEEE Transactions on Systems, Man and Cybernetics: Systems (SMC)
 - System & Control Letters (SCL)
@@ -23,6 +22,7 @@ redirect_from:
 ## Conference Reviewer
 - IEEE Conference on Decision and Control (CDC)
 - IFAC World Congress (IFAC)
+- IFAC Symposium on System Identification (IFAC SYSID)
 - IEEE Chinese Control Conference (CCC)
 - SICE Annual Conference 
 
