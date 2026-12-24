@@ -16,7 +16,7 @@ Preprints
 3. Die Gan, Shuning Chen and **Ying Wang**\*, [Distributed LMS tracking of time-varying parameters under compressed communication](https://arxiv.org/abs/2610.39229), under review, 2026.
 4. Tianning Han, **Ying Wang**, Zhenxiao Tang and Yanlong Zhao*, Asymptotically optimal and low-complexity identification for binary-valued systems, under review, 2026.
 5. Yibo Shi, **Ying Wang**, Karl Henrik Johansson and Cristian. R. Rojas, [Universal quantizer design for identification of systems with memory](https://arxiv.org/abs/2611.20836), under review, 2026.
-6. Jian Guo, **Ying Wang**\*, Wenchao Xue, Yanlong Zhao and Ji-Feng Zhang, [Binary Identification of FIR Systems under Nonstationary Noise with Unknown Distributions ](https://arxiv.org/abs/2612.39257), under review, 2026.
+6. Jian Guo, **Ying Wang**\*, Wenchao Xue, Yanlong Zhao and Ji-Feng Zhang, [Binary identification of FIR Systems under nonstationary noise with unknown distributions ](https://arxiv.org/abs/2612.39257), under review, 2026.
 
 
 
