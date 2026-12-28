@@ -11,18 +11,18 @@ redirect_from:
 
 Education
 ======
-* Academy of Mathematics and Systems Science, Chinese Academy of Science (AMSS, CAS), China, Sep 2017 – Jun 2022
+* Academy of Mathematics and Systems Science, Chinese Academy of Science (AMSS, CAS), China, 2017 – 2022
   * Ph.D. in System Theory
   * Supervisor: Ji-Feng Zhang (Professor, AMSS; Fellow of IEEE, IFAC, CAA)
-* Wuhan University (WHU), Wuhan, China, Sep 2013 – Jun 2017
+* Wuhan University (WHU), Wuhan, China, 2013 – 2017
   * B.S. in Mathematics
 
 
 Work experience
 ======
-* Postdoc Fellow, KTH Royal Institute of Technology, Feb 2024-present
+* Postdoc Fellow, KTH Royal Institute of Technology, 2024-present
   * Advisor: Karl H. Johansson (Professor, KTH; Fellow of Royal Swedish Academy of Engineering Sciences, IEEE)
-* Postdoc Fellow, AMSS, CAS, Jul 2022 - present
+* Postdoc Fellow, AMSS, CAS, 2022 - 2024
   * Advisor: Yanlong Zhao (Professor, AMSS；Fellow of CAA)
   
 Award and honors
